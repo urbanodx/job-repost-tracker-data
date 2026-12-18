@@ -34,7 +34,7 @@ An active listing counts as **reposted** only when **all four conditions** hold:
 ### Platform caveats you must read before comparing rows
 
 - **Why iCIMS shows 0.0% reposted:** iCIMS accounts for 84,613 open roles in 2026-W51 and shows `0.0%` reposted because iCIMS ads (and some custom careers-site ads) do not carry a stable `(company, title, place)` fingerprint key in RoleFinder, so they never match closed listings. Treat iCIMS's `0.0%` as **unmeasured**, not as evidence of zero reposting.
-- **Why SAP SuccessFactors shows high 30+ day age:** SAP SuccessFactors shows `0.0%` seen 30+ days (0 of 39,081 roles in 2026-W51). Age is measured from the earlier of the board's posting date and RoleFinder's first sighting. Dated ads older than the 21-day freshness limit leave search unless the board re-dates them. SAP SuccessFactors and Gupy ads carry no board posting date (43,971 undated open roles overall), so their age counts days since RoleFinder first saw them (most were first indexed on 3 November 2026), not how long the employer has kept the job up.
+- **Why 30+ / 60+ / 90+ day shares are low (and shifted after 2026-W49):** Age is measured from the earlier of the board's posting date and RoleFinder's first sighting. Dated ads leave search 21 days after their posting date, and undated ads (43,971 open roles in 2026-W51, including SAP SuccessFactors and Gupy) leave 21 days after RoleFinder first saw them. Any listing still counted at 30+ days had its board posting date moved forward after RoleFinder first saw it (the board re-dates it). Starting with `2026-W50` (7 December 2026), undated roles follow this 21-day cap too; `2026-W49` kept undated roles open longer, so 30+, 60+, and 90+ day shares are lower from `2026-W50` onward.
 - **Retention window and partial reads:** Closed listings are kept for 30 days after last sighting, so reposts after a longer gap are missed. On very large boards where only the newest roles are read, an ad can be marked closed while still visible on the board.
 - **Not a fake-job detector:** A repost share is not a count of fake ("ghost") jobs. Roles stay open or come back for legitimate reasons: year-round continuous hiring (care work, drivers, nurses, retail staff), multi-seat openings under one ad, slow hiring, or a genuine second opening after the first hire. RoleFinder never labels an individual listing as fake.
 - **Minimum cell size & overlap:** Countries, roles, and sources need at least 100 active roles to appear. A role listed in two countries or matching two role groups counts in each row; totals count each listing once.
@@ -59,14 +59,14 @@ Top 12 platforms and public feeds by open role volume, sorted below by repost ra
 | Paylocity | 22,383 | 2,228 | 10.0% | 1.1% |
 | Arbeitnow | 9,880 | 862 | 8.7% | 0.0% |
 | Workday | 239,833 | 16,365 | 6.8% | 0.3% |
-| SAP SuccessFactors (+) | 39,081 | 1,745 | 4.5% | 0.0% |
+| SAP SuccessFactors | 39,081 | 1,745 | 4.5% | 0.0% |
 | Eightfold | 11,636 | 428 | 3.7% | 0.0% |
 | Ashby | 9,198 | 337 | 3.7% | 0.6% |
 | EURES | 18,708 | 259 | 1.4% | 0.0% |
 | iCIMS (*) | 84,613 | 0 | 0.0% | 0.0% |
 | Phenom | 7,551 | 0 | 0.0% | 0.0% |
 
-`(*)` `iCIMS` listings lack a stable `(company, title, place)` fingerprint key in RoleFinder, so reposts cannot be matched (`0.0%` means unmeasured). `(+)` `SAP SuccessFactors` listings carry no posting date, so `Seen 30+ days` reflects days since RoleFinder first indexed them.
+`(*)` `iCIMS` listings lack a stable `(company, title, place)` fingerprint key in RoleFinder, so reposts cannot be matched (`0.0%` means unmeasured).
 
 ## By Role Group
 
@@ -111,6 +111,16 @@ Top 15 countries by open role volume (each with at least 100 open roles), sorted
 | Switzerland | 3,776 | 87 | 2.3% | 0.1% |
 | France | 16,004 | 336 | 2.1% | 0.3% |
 | Spain | 7,861 | 138 | 1.8% | 0.3% |
+
+## Week by Week
+
+All open roles, newest week first. From `2026-W50` (7 December 2026), undated roles leave search after 21 days too, lowering 30+ day shares compared with `2026-W49`.
+
+| Week | Open roles | Reposted | Repost rate | Seen 30+ days | Seen 60+ days |
+|---|---:|---:|---:|---:|---:|
+| `2026-W51` | 577,803 | 33,925 | 5.9% | 0.4% | 0.0% |
+| `2026-W50` | 590,590 | 28,463 | 4.8% | 0.3% | 0.0% |
+| `2026-W49` | 675,227 | 30,421 | 4.5% | 1.9% | 0.0% |
 
 ## Data Schema
 

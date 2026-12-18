@@ -173,6 +173,7 @@ def render_readme(payload: dict[str, Any]) -> str:
     by_ats = payload["by_ats"]
     by_role = payload["by_role"]
     by_country = payload["by_country"]
+    history = payload.get("history", [])
 
     repost_gap_days = int(method.get("repost_gap_days", 14))
     closed_kept_days = int(method.get("closed_kept_days", 30))
@@ -185,7 +186,6 @@ def render_readme(payload: dict[str, Any]) -> str:
     countries_sorted = sort_by_repost_rate(by_country)
 
     icims_row = find_by_slug(by_ats, "icims")
-    sf_row = find_by_slug(by_ats, "successfactors")
     employer_row = find_by_slug(by_source_type, "employer-boards")
     feed_row = find_by_slug(by_source_type, "job-feeds")
 
@@ -203,12 +203,6 @@ def render_readme(payload: dict[str, Any]) -> str:
         f"`{fmt_pct(icims_row['share_reposted'])}` reposted"
         if icims_row
         else "iCIMS shows `0.0%` reposted"
-    )
-    sf_clause = (
-        f"SAP SuccessFactors shows `{fmt_pct(sf_row['share_open_30'])}` seen 30+ days "
-        f"({fmt_int(sf_row['open_30'])} of {fmt_int(sf_row['active'])} roles in {week})"
-        if sf_row
-        else "SAP SuccessFactors shows a high share seen 30+ days"
     )
     source_split_clause = (
         f"{fmt_pct(employer_row['share_reposted'])} on employers' own job boards and careers sites vs "
@@ -285,13 +279,16 @@ def render_readme(payload: dict[str, Any]) -> str:
             "**unmeasured**, not as evidence of zero reposting."
         ),
         (
-            f"- **Why SAP SuccessFactors shows high 30+ day age:** {sf_clause}. Age is measured "
-            "from the earlier of the board's posting date and RoleFinder's first sighting. Dated "
-            f"ads older than the {freshness_limit_days}-day freshness limit leave search unless "
-            "the board re-dates them. SAP SuccessFactors and Gupy ads carry no board posting date "
-            f"({fmt_int(pop['undated'])} undated open roles overall), so their age counts days "
-            "since RoleFinder first saw them (most were first indexed on 3 November 2026), not "
-            "how long the employer has kept the job up."
+            f"- **Why 30+ / 60+ / 90+ day shares are low (and shifted after 2026-W49):** Age is "
+            "measured from the earlier of the board's posting date and RoleFinder's first sighting. "
+            f"Dated ads leave search {freshness_limit_days} days after their posting date, and "
+            f"undated ads ({fmt_int(pop['undated'])} open roles in {week}, including SAP "
+            f"SuccessFactors and Gupy) leave {freshness_limit_days} days after RoleFinder first "
+            "saw them. Any listing still counted at 30+ days had its board posting date moved "
+            "forward after RoleFinder first saw it (the board re-dates it). Starting with "
+            f"`2026-W50` (7 December 2026), undated roles follow this {freshness_limit_days}-day "
+            "cap too; `2026-W49` kept undated roles open longer, so 30+, 60+, and 90+ day shares "
+            "are lower from `2026-W50` onward."
         ),
         (
             f"- **Retention window and partial reads:** Closed listings are kept for {closed_kept_days} "
@@ -350,8 +347,6 @@ def render_readme(payload: dict[str, Any]) -> str:
         label = ats_labels[slug]
         if slug == "icims" and float(row["share_reposted"]) == 0.0:
             label = f"{label} (*)"
-        elif slug == "successfactors":
-            label = f"{label} (+)"
         lines.append(
             f"| {label} | {fmt_int(row['active'])} | {fmt_int(row['reposted'])} | "
             f"{fmt_pct(row['share_reposted'])} | {fmt_pct(row['share_open_30'])} |"
@@ -362,9 +357,7 @@ def render_readme(payload: dict[str, Any]) -> str:
             "",
             (
                 "`(*)` `iCIMS` listings lack a stable `(company, title, place)` fingerprint key in "
-                "RoleFinder, so reposts cannot be matched (`0.0%` means unmeasured). "
-                "`(+)` `SAP SuccessFactors` listings carry no posting date, so `Seen 30+ days` "
-                "reflects days since RoleFinder first indexed them."
+                "RoleFinder, so reposts cannot be matched (`0.0%` means unmeasured)."
             ),
             "",
             "## By Role Group",
@@ -408,6 +401,34 @@ def render_readme(payload: dict[str, Any]) -> str:
             f"{fmt_int(row['reposted'])} | {fmt_pct(row['share_reposted'])} | "
             f"{fmt_pct(row['share_open_30'])} |"
         )
+
+    weeks_history = [{"week": week, "totals": totals}] + list(history)
+    if len(weeks_history) >= 2:
+        week_names = {str(w.get("week") or "") for w in weeks_history}
+        hist_note = "All open roles, newest week first."
+        if "2026-W49" in week_names and any(w >= "2026-W50" for w in week_names):
+            hist_note += (
+                f" From `2026-W50` (7 December 2026), undated roles leave search after "
+                f"{freshness_limit_days} days too, lowering 30+ day shares compared with `2026-W49`."
+            )
+        lines.extend(
+            [
+                "",
+                "## Week by Week",
+                "",
+                hist_note,
+                "",
+                "| Week | Open roles | Reposted | Repost rate | Seen 30+ days | Seen 60+ days |",
+                "|---|---:|---:|---:|---:|---:|",
+            ]
+        )
+        for entry in weeks_history:
+            wt = entry.get("totals") or {}
+            lines.append(
+                f"| `{md_escape(str(entry.get('week') or ''))}` | {fmt_int(wt['active'])} | "
+                f"{fmt_int(wt['reposted'])} | {fmt_pct(wt['share_reposted'])} | "
+                f"{fmt_pct(wt['share_open_30'])} | {fmt_pct(wt['share_open_60'])} |"
+            )
 
     lines.extend(
         [
