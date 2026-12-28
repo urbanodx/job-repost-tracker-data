@@ -1,46 +1,46 @@
 week,table,slug,name,active,open_30,open_60,open_90,reposted,share_open_30,share_open_60,share_open_90,share_reposted
-2026-W52,total,all,All open roles,595477,3066,1,0,34921,0.5,0.0,0.0,5.9
-2026-W52,source_type,employer-boards,Employers' own job boards and careers sites,553525,3066,1,0,32932,0.6,0.0,0.0,5.9
-2026-W52,source_type,job-feeds,Public job boards and employment services,41952,0,0,0,1989,0.0,0.0,0.0,4.7
-2026-W52,country,united-states,United States,355387,2255,1,0,24552,0.6,0.0,0.0,6.9
-2026-W52,country,india,India,25342,41,0,0,1488,0.2,0.0,0.0,5.9
-2026-W52,country,united-kingdom,United Kingdom,24071,60,0,0,774,0.2,0.0,0.0,3.2
-2026-W52,country,canada,Canada,22649,51,0,0,1165,0.2,0.0,0.0,5.1
-2026-W52,country,germany,Germany,21481,46,0,0,780,0.2,0.0,0.0,3.6
-2026-W52,country,france,France,15843,45,0,0,454,0.3,0.0,0.0,2.9
-2026-W52,country,brazil,Brazil,8309,14,0,0,654,0.2,0.0,0.0,7.9
-2026-W52,country,spain,Spain,8070,31,0,0,141,0.4,0.0,0.0,1.7
-2026-W52,country,poland,Poland,5934,16,0,0,139,0.3,0.0,0.0,2.3
-2026-W52,country,mexico,Mexico,5738,8,0,0,366,0.1,0.0,0.0,6.4
-2026-W52,country,netherlands,Netherlands,5594,9,0,0,134,0.2,0.0,0.0,2.4
-2026-W52,country,australia,Australia,5378,10,0,0,190,0.2,0.0,0.0,3.5
-2026-W52,country,china,China,4257,4,0,0,223,0.1,0.0,0.0,5.2
-2026-W52,country,singapore,Singapore,4256,18,0,0,161,0.4,0.0,0.0,3.8
-2026-W52,country,sweden,Sweden,3808,1,0,0,164,0.0,0.0,0.0,4.3
-2026-W52,role,healthcare,Healthcare,51171,482,0,0,4286,0.9,0.0,0.0,8.4
-2026-W52,role,sales,Sales,49699,196,0,0,3691,0.4,0.0,0.0,7.4
-2026-W52,role,retail,Retail and Hospitality,45022,75,0,0,4720,0.2,0.0,0.0,10.5
-2026-W52,role,technician,Technician and Trades,38799,633,0,0,3231,1.6,0.0,0.0,8.3
-2026-W52,role,finance,Finance and Accounting,31542,89,0,0,1140,0.3,0.0,0.0,3.6
-2026-W52,role,nurse,Nursing,28525,128,0,0,1919,0.4,0.0,0.0,6.7
-2026-W52,role,operations,Operations and Supply Chain,17145,53,0,0,580,0.3,0.0,0.0,3.4
-2026-W52,role,customer-support,Customer Support,16770,47,0,0,1462,0.3,0.0,0.0,8.7
-2026-W52,role,internship,Internship,16394,48,0,0,560,0.3,0.0,0.0,3.4
-2026-W52,role,software-engineer,Software Engineer,16138,58,0,0,806,0.4,0.0,0.0,5.0
-2026-W52,role,project-manager,Project Manager,11367,47,0,0,379,0.4,0.0,0.0,3.3
-2026-W52,role,driver,Driver,11056,36,0,0,1143,0.3,0.0,0.0,10.3
-2026-W52,role,marketing,Marketing,9958,34,0,0,271,0.3,0.0,0.0,2.7
-2026-W52,role,mechanical-engineer,Mechanical Engineer,8571,20,0,0,378,0.2,0.0,0.0,4.4
-2026-W52,role,administrative,Administrative,8475,37,1,0,355,0.4,0.0,0.0,4.2
-2026-W52,source,workday,Workday,255993,1178,1,0,16730,0.5,0.0,0.0,6.5
-2026-W52,source,icims,iCIMS,71222,0,0,0,0,0.0,0.0,0.0,0.0
-2026-W52,source,greenhouse,Greenhouse,52552,1533,0,0,4705,2.9,0.0,0.0,9.0
-2026-W52,source,successfactors,SAP SuccessFactors,43671,0,0,0,2062,0.0,0.0,0.0,4.7
-2026-W52,source,oracle,Oracle Recruiting,34918,4,0,0,4092,0.0,0.0,0.0,11.7
-2026-W52,source,paylocity,Paylocity,24852,199,0,0,2353,0.8,0.0,0.0,9.5
-2026-W52,source,eures,EURES,21080,0,0,0,624,0.0,0.0,0.0,3.0
-2026-W52,source,eightfold,Eightfold,11107,3,0,0,486,0.0,0.0,0.0,4.4
-2026-W52,source,lever,Lever,9925,58,0,0,1128,0.6,0.0,0.0,11.4
-2026-W52,source,ashby,Ashby,9812,76,0,0,357,0.8,0.0,0.0,3.6
-2026-W52,source,arbeitnow,Arbeitnow,9451,0,0,0,774,0.0,0.0,0.0,8.2
-2026-W52,source,bamboohr,BambooHR,7667,6,0,0,336,0.1,0.0,0.0,4.4
+2026-W53,total,all,All open roles,494368,2272,1,0,29897,0.5,0.0,0.0,6.0
+2026-W53,source_type,employer-boards,Employers' own job boards and careers sites,455629,2272,1,0,27499,0.5,0.0,0.0,6.0
+2026-W53,source_type,job-feeds,Public job boards and employment services,38739,0,0,0,2398,0.0,0.0,0.0,6.2
+2026-W53,country,united-states,United States,291140,1541,0,0,20234,0.5,0.0,0.0,6.9
+2026-W53,country,united-kingdom,United Kingdom,21421,58,1,0,830,0.3,0.0,0.0,3.9
+2026-W53,country,india,India,20891,34,0,0,1312,0.2,0.0,0.0,6.3
+2026-W53,country,germany,Germany,19013,36,0,0,777,0.2,0.0,0.0,4.1
+2026-W53,country,canada,Canada,18594,48,0,0,909,0.3,0.0,0.0,4.9
+2026-W53,country,france,France,14131,67,0,0,644,0.5,0.0,0.0,4.6
+2026-W53,country,brazil,Brazil,6573,9,0,0,619,0.1,0.0,0.0,9.4
+2026-W53,country,spain,Spain,6443,13,0,0,170,0.2,0.0,0.0,2.6
+2026-W53,country,poland,Poland,5167,13,0,0,135,0.3,0.0,0.0,2.6
+2026-W53,country,mexico,Mexico,4910,10,0,0,331,0.2,0.0,0.0,6.7
+2026-W53,country,australia,Australia,4729,16,0,0,174,0.3,0.0,0.0,3.7
+2026-W53,country,netherlands,Netherlands,4450,10,0,0,151,0.2,0.0,0.0,3.4
+2026-W53,country,china,China,3975,5,0,0,259,0.1,0.0,0.0,6.5
+2026-W53,country,singapore,Singapore,3697,16,0,0,143,0.4,0.0,0.0,3.9
+2026-W53,country,sweden,Sweden,3648,1,0,0,74,0.0,0.0,0.0,2.0
+2026-W53,role,healthcare,Healthcare,42223,250,0,0,3466,0.6,0.0,0.0,8.2
+2026-W53,role,sales,Sales,41911,132,0,0,3047,0.3,0.0,0.0,7.3
+2026-W53,role,retail,Retail and Hospitality,38224,60,0,0,3773,0.2,0.0,0.0,9.9
+2026-W53,role,technician,Technician and Trades,31865,506,0,0,2762,1.6,0.0,0.0,8.7
+2026-W53,role,finance,Finance and Accounting,26142,75,0,0,970,0.3,0.0,0.0,3.7
+2026-W53,role,nurse,Nursing,22730,101,0,0,1742,0.4,0.0,0.0,7.7
+2026-W53,role,operations,Operations and Supply Chain,14624,33,0,0,524,0.2,0.0,0.0,3.6
+2026-W53,role,customer-support,Customer Support,13872,39,0,0,1225,0.3,0.0,0.0,8.8
+2026-W53,role,internship,Internship,13145,27,0,0,467,0.2,0.0,0.0,3.6
+2026-W53,role,software-engineer,Software Engineer,13125,40,0,0,751,0.3,0.0,0.0,5.7
+2026-W53,role,project-manager,Project Manager,9469,53,0,0,325,0.6,0.0,0.0,3.4
+2026-W53,role,driver,Driver,9029,32,0,0,860,0.4,0.0,0.0,9.5
+2026-W53,role,marketing,Marketing,8505,32,0,0,218,0.4,0.0,0.0,2.6
+2026-W53,role,mechanical-engineer,Mechanical Engineer,7203,18,0,0,329,0.2,0.0,0.0,4.6
+2026-W53,role,administrative,Administrative,7038,24,0,0,315,0.3,0.0,0.0,4.5
+2026-W53,source,workday,Workday,221154,777,1,0,14393,0.4,0.0,0.0,6.5
+2026-W53,source,greenhouse,Greenhouse,46212,1231,0,0,3525,2.7,0.0,0.0,7.6
+2026-W53,source,icims,iCIMS,43732,0,0,0,0,0.0,0.0,0.0,0.0
+2026-W53,source,successfactors,SAP SuccessFactors,32925,0,0,0,1778,0.0,0.0,0.0,5.4
+2026-W53,source,oracle,Oracle Recruiting,29345,2,0,0,3396,0.0,0.0,0.0,11.6
+2026-W53,source,paylocity,Paylocity,23987,146,0,0,1886,0.6,0.0,0.0,7.9
+2026-W53,source,eures,EURES,19804,0,0,0,925,0.0,0.0,0.0,4.7
+2026-W53,source,eightfold,Eightfold,10827,3,0,0,371,0.0,0.0,0.0,3.4
+2026-W53,source,ashby,Ashby,8903,50,0,0,330,0.6,0.0,0.0,3.7
+2026-W53,source,arbeitnow,Arbeitnow,8290,0,0,0,810,0.0,0.0,0.0,9.8
+2026-W53,source,lever,Lever,8093,52,0,0,744,0.6,0.0,0.0,9.2
+2026-W53,source,bamboohr,BambooHR,6518,3,0,0,261,0.0,0.0,0.0,4.0
